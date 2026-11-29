@@ -165,8 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> A SQL statement walks into a bar and sees two tables.
-It approaches, and asks "may I join you?" (1795850470) 😆
+> Your mama's so FAT she can't save files bigger than 4GB. (1795935238) 😆
 <!-- JOKE-END -->
 
 ---
