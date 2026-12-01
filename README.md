@@ -165,12 +165,9 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> "Knock, knock."
-"Who's there?"
-
-[very long pause]
-
-"Java." (1796024361) 😆
+> Documentation is like sex:
+When it's good, it's very good.
+When it's bad, it's better than nothing... (1796139136) 😆
 <!-- JOKE-END -->
 
 ---
