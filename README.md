@@ -165,7 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> Saying that Java is nice because it works on every OS is like saying that anal sex is nice because it works on every gender. (1797255268) 😆
+> If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does. (1797362053) 😆
 <!-- JOKE-END -->
 
 ---
