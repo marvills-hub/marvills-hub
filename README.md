@@ -165,7 +165,12 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone. (1797420816) 😆
+> "Knock, knock."
+"Who's there?"
+
+[very long pause]
+
+"Java." (1797485319) 😆
 <!-- JOKE-END -->
 
 ---
