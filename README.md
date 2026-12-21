@@ -165,7 +165,9 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> The generation of random numbers is too important to be left to chance. (1797741300) 😆
+> "Can I tell you a TCP joke?"
+"Please tell me a TCP joke."
+"OK, I'll tell you a TCP joke." (1797829206) 😆
 <!-- JOKE-END -->
 
 ---
