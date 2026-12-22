@@ -165,9 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> "Can I tell you a TCP joke?"
-"Please tell me a TCP joke."
-"OK, I'll tell you a TCP joke." (1797829206) 😆
+> Being a self-taught developer is almost the same as being a cut neck chicken because you have no sense of direction in the beginning. (1797920374) 😆
 <!-- JOKE-END -->
 
 ---
