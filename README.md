@@ -165,7 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> Being a self-taught developer is almost the same as being a cut neck chicken because you have no sense of direction in the beginning. (1797920374) 😆
+> Saying that Java is nice because it works on every OS is like saying that anal sex is nice because it works on every gender. (1798004383) 😆
 <!-- JOKE-END -->
 
 ---
