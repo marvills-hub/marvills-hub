@@ -165,7 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says "Do you get the reference?" But Java didn't. (1798090969) 😆
+> I'd tell you a joke about NAT but I would have to translate. (1798176686) 😆
 <!-- JOKE-END -->
 
 ---
