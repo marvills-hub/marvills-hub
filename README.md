@@ -165,7 +165,10 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science. (1798262916) 😆
+> Eight bytes walk into a bar.
+The bartender asks, "Can I get you anything?"
+"Yeah," reply the bytes.
+"Make us a double." (1798348585) 😆
 <!-- JOKE-END -->
 
 ---
