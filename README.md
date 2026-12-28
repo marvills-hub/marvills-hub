@@ -165,10 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> Eight bytes walk into a bar.
-The bartender asks, "Can I get you anything?"
-"Yeah," reply the bytes.
-"Make us a double." (1798348585) 😆
+> Debugging is like being the detective in a crime movie where you're also the murderer at the same time. (1798436830) 😆
 <!-- JOKE-END -->
 
 ---
