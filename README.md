@@ -165,12 +165,7 @@
 ## 😂 Programming Joke
 
 <!-- JOKE-START -->
-> "Knock, knock."
-"Who's there?"
-
-[very long pause]
-
-"Java." (1798609852) 😆
+> UDP is better in the COVID era since it avoids unnecessary handshakes. (1798696376) 😆
 <!-- JOKE-END -->
 
 ---
